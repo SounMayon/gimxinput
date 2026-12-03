@@ -136,11 +136,6 @@ int ev_init(const GPOLL_INTERFACE * poll_interface __attribute__((unused)), unsi
   if(mkb_source == GE_MKB_SOURCE_PHYSICAL)
   {
     capture.hwnd = FindWindow(RAWINPUT_CLASS_NAME, RAWINPUT_WINDOW_NAME);
-    if (capture.hwnd == NULL)
-    {
-      PRINT_ERROR_GETLASTERROR("FindWindow");
-      return -1;
-    }
   }
   else if(mkb_source == GE_MKB_SOURCE_WINDOW_SYSTEM)
   {

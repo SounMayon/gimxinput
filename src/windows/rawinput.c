@@ -306,6 +306,10 @@ static int register_raw_input(int state) {
 
 static int init_event_queue(void)
 {
+    /* RawInputMsgWindow desactive : evite le hook global RIDEV_INPUTSINK et le gel de la file Win32 */
+    (void)RawWndProc;
+    return 1;
+
     HANDLE hInstance = GetModuleHandle(NULL);
     
     WNDCLASSEX wce = {
