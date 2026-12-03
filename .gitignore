@@ -53,3 +53,5 @@ dkms.conf
 
 test/ginput_haptic_test
 test/ginput_test
+src/windows/events.c.bak
+src/windows/rawinput.c.bak
